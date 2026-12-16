@@ -1,0 +1,16 @@
+{
+  "name": "weichat-plus",
+  "version": "2.7.2",
+  "description": "Lightweight, controllable local WeChat archive & automation workbench (Node.js + Electron, zero native deps).",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "start:backend": "node backend/server.mjs",
+    "test:backend": "node --test tests/backend.test.mjs",
+    "test:e2e": "node --test tests/full-e2e.test.mjs"
+  },
+  "optionalDependencies": {
+    "electron": "^35.0.0"
+  }
+}
